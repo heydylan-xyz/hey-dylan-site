@@ -5,22 +5,26 @@ date: 2025-11-01
 tags: ['UX design', 'Ancestry','case study']
 image: '/assets/images/gallery/ancestry-roles-permissions-cover.png'
 og_image: '/assets/og-images/ancestry-roles-permissions-og.png'
-og_image_alt: "Comparison of the Roles & Permissions dashboard across desktop and mobile, highlighting the pet-level management."
+og_image_alt: "Comparing Roles & Permissions dashboard across desktop and mobile, highlighting pet-level management."
 alt: "Desktop and mobile mockups of the Roles & Permissions dashboard, highlighting the 'Winston' profile management view and invitation status tabs."
 credit: Ancestry / Know Your Pet DNA
 gallery:
   - image: "/posts/2025/pet-dna-roles-permissions/roles-permissions-mob-1.png"
-    alt: "A pet-level view of Your pets where users can manage who has access to a dog named Winston."
+    alt: "Mobile Roles & permissions screen showing Your pets with Accepted and Pending tabs."
     caption: "Pet-level view of Accepted and Pending roles"
+    description: "Mobile view under Account settings > Roles & permissions showing the Your pets section. Helper copy explains how to invite others to view, collaborate, or manage DNA tests and reports, followed by Accepted and Pending tabs. Under Accepted, Winston appears with a dog avatar, a chevron link to manage access, and an Owner role label above the Pets shared with you heading."
   - image: "/posts/2025/pet-dna-roles-permissions/roles-permissions-mob-3.png"
-    alt: "View showing multiple dogs shared and accepted by the user, each with different permissions levels and an icon indicating a pending invitation."
+    alt: "Mobile Pets shared with you screen listing multiple dogs and a Pending notification dot."
     caption: "Multi-pet management view"
+    description: "Mobile view of the Pets shared with you section, displaying Accepted and Pending tabs with a red notification dot on Pending. Under the Accepted tab, three shared dog profiles are listed with their assigned permission levels: Luna (Friends & Family), Tank (Friends & Family), and Pickles (Caretaker), each with a chevron to view details."
   - image: "/posts/2025/pet-dna-roles-permissions/roles-permissions-mob-4.png"
-    alt: "A view showing the human users with access to the dog named Winston and their associated roles, with options to remove or modify their permissions."
+    alt: "Mobile collaborator list for Winston with Invite button, role dropdowns, and Remove actions."
     caption: "Invited external collaborators"
+    description: "Mobile view for Winston featuring a primary Invite button and Accepted/Pending tabs above the People list. Jane Doe (You) is listed as Owner, followed by external collaborators John Doe and Beyoncé Knowles, each assigned the Friends & Family role with a role selector dropdown, a disabled Save button, and an active Remove button."
   - image: "/posts/2025/pet-dna-roles-permissions/roles-permissions-mob-5.png"
-    alt: "View showing access to a dog named Pickles that the user had accepted and who invited them, with the option to remove it."
+    alt: "Mobile screen for Pickles showing an accepted Caretaker invitation and a Remove button."
     caption: "Accepted incoming 'Caretaker' role"
+    description: "Mobile view under Roles & permissions for Pickles displaying a confirmation notice that you accepted Brenda Meeks' invitation to the Caretaker role. Below under People, Brenda Meeks is listed with a Caretaker role dropdown and a prominent green Remove button to revoke access."
 ---
 
 ## Overview
@@ -41,8 +45,9 @@ Early wireframes attempted to manage all collaborators across all pets on a sing
 
 {% imageKeys {
   "src": "/posts/2025/pet-dna-roles-permissions/pet-level-management-dsk.png",
-  "alt": "The redesigned pet-level management interface on desktop, showing multiple pet profiles and their associated roles and permissions settings.",
+  "alt": "Redesigned desktop pet-level management interface showing multiple pet profiles.",
   "caption": "A scalable hierarchy that organizes collaborators by pet profile.",
+  "description": "Displays the redesigned pet-level management interface on desktop, showing multiple pet profiles alongside their associated roles and permissions settings.",
   "loading": "lazy"
 } %}
 
@@ -52,8 +57,9 @@ To reduce the learning curve for existing customers, I referenced the core Ances
 
 {% imageKeys {
   "src": "/posts/2025/pet-dna-roles-permissions/ancestry-test-sharing-screens.png",
-  "alt": "Reference screens from the core Ancestry DNA experience used to ensure design consistency and user familiarity.",
+  "alt": "Reference screens from the core Ancestry DNA sharing experience.",
   "caption": "Aligning with Ancestry DNA sharing patterns for a consistent user experience.",
+  "description": "Reference screens from the core Ancestry DNA experience used to ensure design consistency and user familiarity.",
   "loading": "lazy"
 } %}
 
@@ -65,8 +71,9 @@ I designed a clear invitation flow that allows owners to add collaborators by em
 
 {% imageKeys {
   "src": "/posts/2025/pet-dna-roles-permissions/invitation-flow.png",
-  "alt": "Screens showing UI for inviting a new contributor, including role selection and email confirmation.",
+  "alt": "UI screens for inviting a new contributor.",
   "caption": "A detailed process for adding new collaborators.",
+  "description": "Screens showing the user interface for inviting a new contributor, including role selection and email confirmation.",
   "loading": "lazy"
 } %}
 
@@ -87,8 +94,9 @@ Dogs are not static and their needs aren't, either! I designed a straightforward
 
 {% imageKeys {
   "src": "/posts/2025/pet-dna-roles-permissions/changing-roles.png",
-  "alt": "Desktop and mobile UI showing the interface for adjusting an existing collaborator's role or removing their access.",
+  "alt": "Desktop and mobile UI for adjusting or removing a collaborator's role.",
   "caption": "Owners can easily adjust roles or revoke access at any time.",
+  "description": "Desktop and mobile views showing the interface for adjusting an existing collaborator's role or removing their access.",
   "loading": "lazy"
 } %}
 
@@ -98,8 +106,9 @@ Designing for professional users like veterinarians or caretakers meant providin
 
 {% imageKeys {
   "src": "/posts/2025/pet-dna-roles-permissions/permissions-modal-dsk.png",
-  "alt": "A permissions matrix modal detailing the specific capabilities for roles including Caretaker and Veterinarian, with granular items ranging from viewing traits reports and managing tests to editing pet details and deleting results.",
+  "alt": "Desktop permissions matrix modal comparing capabilities across collaborator roles.",
   "caption": "Explicit role definitions eliminate ambiguity during the invitation process.",
+  "description": "A permissions matrix modal detailing specific capabilities for roles including Caretaker and Veterinarian, with granular items ranging from viewing traits reports and managing tests to editing pet details and deleting results.",
   "loading": "lazy"
 } %}
 
@@ -109,8 +118,9 @@ This project was designed to grow the product's value proposition by enabling se
 
 {% imageKeys {
   "src": "/posts/2025/pet-dna-roles-permissions/roles-permissions-dsk-3.png",
-  "alt": "Additional view of the desktop management dashboard featuring collaborator roles and management options.",
+  "alt": "Desktop management dashboard showing collaborator roles and options.",
   "caption": "The final dashboard organizes complex user permissions into a scannability-focused interface.",
+  "description": "Additional view of the desktop management dashboard featuring collaborator roles and management options.",
   "loading": "lazy"
 } %}
 

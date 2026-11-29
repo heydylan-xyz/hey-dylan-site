@@ -20,6 +20,7 @@ const processImage = async options => {
     src,
     alt = '',
     caption = '',
+    description = '',
     loading = 'lazy',
     containerClass,
     imageClass,
@@ -73,9 +74,16 @@ const processImage = async options => {
 
   const pictureElement = `<picture> ${imageSources}<img ${imageAttributes}></picture>`;
 
-  return caption
-    ? `<figure slot="image"${containerClass ? ` class="${containerClass}"` : ''}>${pictureElement}<figcaption>${caption}</figcaption></figure>`
-    : `<picture slot="image"${containerClass ? ` class="${containerClass}"` : ''}>${imageSources}<img ${imageAttributes}></picture>`;
+  const detailsElement = description
+    ? `<details class="image-description"><summary>Image description</summary><p>${description}</p></details>`
+    : '';
+
+  if (caption || description) {
+    const captionElement = caption ? `<figcaption>${caption}</figcaption>` : '';
+    return `<figure slot="image"${containerClass ? ` class="${containerClass}"` : ''}>${pictureElement}${captionElement}${detailsElement}</figure>`;
+  }
+
+  return `<picture slot="image"${containerClass ? ` class="${containerClass}"` : ''}>${imageSources}<img ${imageAttributes}></picture>`;
 };
 
 // Positional parameters (legacy)

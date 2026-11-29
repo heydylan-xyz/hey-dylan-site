@@ -8,17 +8,21 @@ og_image: '/assets/og-images/solar-planner-og.png'
 og_image_alt: "Jackery Solar Planner in two stacked tablet mockups previewing solar configuration steps."
 gallery:
   - image: "/posts/2026/solar-planner/solar-planner-1.png"
-    alt: 'Define Your Energy Needs. A device grid under category tabs (Kitchen, Comfort & Health, Tech, Recreation) shows selectable items like Air Purifier and Hearing Aid Charger with inline hour/day steppers. A sidebar tallies Daily Demand in watt-hours with a per-device breakdown and a Next: Choose Station button.'
+    alt: 'Define Your Energy Needs screen showing a categorized device grid and Daily Demand sidebar.'
     caption: 'Step 1: Gear selection'
+    description: "Under category tabs (Kitchen, Comfort & Health, Tech, Recreation), a device grid displays selectable items like Air Purifier and Hearing Aid Charger with inline hour/day steppers. A sidebar tallies Daily Demand in watt-hours with a per-device breakdown and a Next: Choose Station button."
   - image: "/posts/2026/solar-planner/solar-planner-2.png"
-    alt: 'Choose Your Power Station. Three station cards each show a capacity bar comparing user demand (1,965 Wh) against the stations total. The sidebar visualizes a battery at 65% used for the selected Explorer 3000 Pro.'
+    alt: "Choose Your Power Station screen with three station capacity cards and a battery sidebar."
     caption: 'Step 2: Station selection'
+    description: "Three power station cards each feature a capacity bar comparing user demand (1,965 Wh) against the station's total capacity. The sidebar visualizes a battery at 65% used for the selected Explorer 3000 Pro."
   - image: "/posts/2026/solar-planner/solar-planner-3.png"
-    alt: 'Plan Your Solar Recovery, in a deficit state. A Sun Intensity slider is set to 100% Sunny. The red Energy Balance card warns that one 100W panel cant keep up and the 8-day charge time makes the shortfall concrete.'
+    alt: "Plan Your Solar Recovery screen in a deficit state with a Sun Intensity slider."
     caption: 'Step 3: Solar configuration'
+    description: "The Sun Intensity slider is set to 100% Sunny. A red Energy Balance card warns that one 100W panel can't keep up, and an 8-day charge time makes the shortfall concrete."
   - image: "/posts/2026/solar-planner/solar-planner-4.png"
-    alt: 'System Review and Checkout. An orange Complete System banner with a ribbon icon tops a Hardware Summary listing the five selected devices with per-day watt-hour draw, followed by regrouped by hardware category rather than by step, so the cart reads as a coherent system.'
+    alt: "System Review and Checkout screen with a Complete System banner and Hardware Summary."
     caption: 'Step 4: System review'
+    description: "An orange Complete System banner with a ribbon icon tops a Hardware Summary listing the five selected devices with their per-day watt-hour draw. Items are regrouped by hardware category rather than by step so the cart reads as a coherent system."
 ---
 
 A configuration modeler for solar hobbyists who've outgrown quiz-based recommendations, built as a companion to Jackery's existing selection tools.

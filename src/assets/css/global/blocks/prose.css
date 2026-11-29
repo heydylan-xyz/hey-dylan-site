@@ -90,3 +90,19 @@
     hyphens: auto;
   }
 }
+
+.prose .image-description {
+  --flow-space: var(--space-xs);
+  color: var(--color-text-accent);
+  font-size: var(--size-step-min-1);
+  max-inline-size: 60ch;
+}
+
+.prose .image-description summary {
+  cursor: pointer;
+}
+
+.prose .image-description p {
+  color: var(--color-text);
+  margin-block-start: var(--space-2xs);
+}

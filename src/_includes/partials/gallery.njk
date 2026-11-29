@@ -14,6 +14,12 @@
           </button>
         </div>
         {%- image item.image, item.alt, item.caption -%}
+        {%- if item.description -%}
+          <details class="image-description">
+            <summary>Image description</summary>
+            <p>{{ item.description }}</p>
+          </details>
+        {%- endif -%}
       </dialog>
       <button data-index="{{ loop.index }}">{%- image item.image, item.alt -%}</button>
     {%- endfor -%}

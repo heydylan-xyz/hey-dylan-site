@@ -1,6 +1,11 @@
 .gallery dialog {
   border-radius: var(--border-radius-medium);
   inset: revert;
+  margin-block: var(--space-l) auto;
+  max-block-size: calc(100dvh - (var(--space-l) * 2));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
 }
 
 /* the image that serves as button */
@@ -51,4 +56,24 @@ is-land:not(:defined) .gallery dialog + button {
 
 .gallery dialog figcaption {
   color: var(--color-light);
+}
+
+.gallery dialog .image-description {
+  color: var(--color-light);
+  font-size: var(--size-step-min-1);
+  margin-block-start: var(--space-2xs);
+  inline-size: 0;
+  min-inline-size: 100%;
+  max-inline-size: min(65ch, 100%);
+  margin-inline: auto;
+}
+
+.gallery dialog .image-description summary {
+  cursor: pointer;
+  text-align: center;
+}
+
+.gallery dialog .image-description p {
+  text-align: start;
+  margin-block-start: var(--space-xs);
 }

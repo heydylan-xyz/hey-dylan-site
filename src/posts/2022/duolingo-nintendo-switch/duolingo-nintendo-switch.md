@@ -31,8 +31,9 @@ What if Duolingo was available for Nintendo Switch? This concept study explores 
 
 {% imageKeys {
   "src": "/posts/2022/duolingo-nintendo-switch/duolingo-switch-devices.png",
-  "alt": "Mockup featuring a trio of Nintendo Switch consoles each displaying a different section of the Duolingo interface including a translation exercise, a splash screen, and available languages the user can learn.",
+  "alt": "Mockup of three Nintendo Switch consoles showing different Duolingo screens.",
   "caption": "Showcasing various interface states in a multi-device layout.",
+  "description": "A trio of Nintendo Switch consoles each displays a different section of the Duolingo interface, including a translation exercise, a splash screen, and available languages the user can learn.",
   "loading": "lazy"
 } %}
 
@@ -44,8 +45,9 @@ The most immediate challenge was the 16:9 fixed orientation. Duolingo’s mobile
 
 {% imageKeys {
   "src": "/posts/2022/duolingo-nintendo-switch/duolingo-switch-frames.png",
-  "alt": "An overview of the Adobe XD workspace showing the organized artboards and logic for various exercise flows.",
+  "alt": "Overview of the Adobe XD workspace showing artboards and exercise flow logic.",
   "caption": "System setup and exercise flow architecture in Adobe XD.",
+  "description": "An overview of the Adobe XD workspace displaying organized artboards and connection logic for various exercise flows.",
   "loading": "lazy"
 } %}
 
@@ -55,8 +57,9 @@ While the Switch has a touchscreen, the experience must be fully navigable via J
 
 {% imageKeys {
   "src": "/posts/2022/duolingo-nintendo-switch/duolingo-switch-controller.png",
-  "alt": "Detailed view of Joy-Con button mapping, showing the D-pad used for navigation and the A-button used for confirmation.",
+  "alt": "Joy-Con button mapping diagram for Handheld Mode and Wireless Solo Mode.",
   "caption": "Mapping tactile controls to Duolingo's interaction patterns.",
+  "description": "Control diagram mapping Joy-Con inputs across two modes. In Handheld Mode, L/ZL and R/ZR switch panels, sticks and the D-pad navigate, A/B or stick clicks confirm, X/ZR go back, Y repeats audio, and minus/plus open Options/Settings. In Wireless Solo Mode on a single horizontal Joy-Con, SL/SR switch panels, A/X confirm, Y goes back, B repeats audio, and minus/plus open Options/Settings.",
   "loading": "lazy"
 } %}
 
@@ -66,8 +69,9 @@ I leveraged Duolingo Brand Resources alongside Nintendo’s Developer Portal gui
 
 {% imageKeys {
   "src": "/posts/2022/duolingo-nintendo-switch/duolingo-switch-packaging.png",
-  "alt": "Concept for a physical Nintendo Switch game box and cartridge featuring Duolingo branding and a Nintendo Switch device.",
+  "alt": "Concept mockup of a physical Nintendo Switch game box and cartridge.",
   "caption": "Concept for physical retail packaging and game media.",
+  "description": "Concept for a physical Nintendo Switch game box and cartridge featuring Duolingo branding alongside a Nintendo Switch console.",
   "loading": "lazy"
 } %}
 
@@ -78,8 +82,9 @@ I leveraged Duolingo Brand Resources alongside Nintendo’s Developer Portal gui
 
 {% imageKeys {
   "src": "/posts/2022/duolingo-nintendo-switch/duolingo-switch-prototype.png",
-  "alt": "A high-fidelity mockup of the final Duolingo UI running on a Nintendo Switch console with connectors mapping interactions between screens.",
+  "alt": "High-fidelity Duolingo UI mockup on a Nintendo Switch with interaction connectors.",
   "caption": "The final high-fidelity concept.",
+  "description": "A high-fidelity mockup of the final Duolingo interface running on a Nintendo Switch console, complete with prototype connectors mapping interactions between screens.",
   "loading": "lazy"
 } %}
 

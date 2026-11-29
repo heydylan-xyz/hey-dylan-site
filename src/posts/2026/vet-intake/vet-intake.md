@@ -40,8 +40,9 @@ The full service architecture maps five entry categories — Routine/Preventativ
 
 {% imageKeys {
   "src": "/posts/2026/vet-intake/vet-intake-figjam.png",
-  "alt": "A flowchart diagram showing the full branching structure of the intake system. Each category splits into decision paths based on factors like symptom severity, whether the issue is new or a follow-up, and live clinic availability, converging on specific appointment outcomes for each scenario.",
+  "alt": "Branching flowchart diagram of the veterinary intake decision paths.",
   "caption": "FigJam flowchart",
+  "description": "A flowchart diagram showing the full branching structure of the intake system. Each category splits into decision paths based on factors like symptom severity, whether the issue is new or a follow-up, and live clinic availability, converging on specific appointment outcomes for each scenario.",
   "loading": "lazy"
 } %}
 
@@ -59,8 +60,9 @@ A sick pet isn't masked by a routine appointment type and David doesn't have to 
 
 {% imageKeys {
   "src": "/posts/2026/vet-intake/david-flow.png",
-  "alt": "Flowchart: David's path through the intake system. Start. Welcome screen: Welcome to City Pet Vet, let's make sure your pet gets the right care. Emergency gate: no emergency symptoms present. Category selected: Routine / Preventative. Service selected: Wellness Exam. Symptom check: new symptoms present, specifically lethargy. Clinical Safety Override triggered. Login or create account. Outcome: Veterinary Consultation booked with DVM. Alternative paths not taken: Urgent Care walk-in, Standard Wellness Path.",
+  "alt": "Flowchart tracing David's path through the veterinary intake system.",
   "caption": "David's user flow",
+  "description": "Starts at the welcome screen (\"Welcome to City Pet Vet, let's make sure your pet gets the right care\") and passes the emergency gate with no emergency symptoms present. After selecting Routine / Preventative and Wellness Exam, a symptom check identifies new lethargy, triggering a Clinical Safety Override. Following account login or creation, the outcome is a Veterinary Consultation booked with a DVM, bypassing the Urgent Care walk-in and Standard Wellness Path alternatives.",
   "loading": "lazy"
 } %}
 
@@ -74,8 +76,9 @@ From there, the system detects an active oncology case on her profile and routes
 
 {% imageKeys {
   "src": "/posts/2026/vet-intake/june-flow.png",
-  "alt": "Flowchart: June's path through the intake system. Start. Welcome screen. Emergency gate: no emergency symptoms present. Category selected: Specialized / Surgery. Service selected: Oncology. Login or create account. Active oncology case found on profile. Outcome: Specialized Follow-up booked for treatment or re-check. Alternative paths not taken: Urgent Care walk-in, Pre-Surgical Consultation.",
+  "alt": "Flowchart tracing June's path through the veterinary intake system.",
   "caption": "June's user flow",
+  "description": "Starts at the welcome screen and passes the emergency gate with no emergency symptoms present. After selecting Specialized / Surgery and Oncology, the flow moves to account login or creation, where an active oncology case is found on the profile. The outcome is a Specialized Follow-up booked for treatment or re-check, bypassing the Urgent Care walk-in and Pre-Surgical Consultation alternatives.",
   "loading": "lazy"
 } %}
 
@@ -89,8 +92,9 @@ The clinic relationship stays intact even at capacity.
 
 {% imageKeys {
   "src": "/posts/2026/vet-intake/safiya-flow.png",
-  "alt": "Flowchart: Safiya's path through the intake system. Start. Welcome screen. Emergency gate: no emergency symptoms present. Category selected: Sick / Injured. New issue selected. Condition assessed as worsening. Login or create account. Same-day availability check: no availability. Critical symptoms check: no critical symptoms present, routed to triage callback. Outcome: Triage Callback with Partner ER Referral. Alternative paths not taken: Urgent Care walk-in, Follow-up path, Stable path, Urgent Consultation same-day fit-in, Walk-in immediate triage.",
+  "alt": "Flowchart tracing Safiya's path through the veterinary intake system.",
   "caption": "Safiya's user flow",
+  "description": "Starts at the welcome screen and passes the emergency gate with no emergency symptoms present. After selecting Sick / Injured and a new issue assessed as worsening, the flow moves to account login or creation. A same-day availability check finds no availability, and a critical symptoms check confirms no critical symptoms are present, routing to a triage callback. The outcome is a Triage Callback with Partner ER Referral, bypassing the Urgent Care walk-in, Follow-up path, Stable path, Urgent Consultation same-day fit-in, and Walk-in immediate triage alternatives.",
   "loading": "lazy"
 } %}
 

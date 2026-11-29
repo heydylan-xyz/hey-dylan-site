@@ -10,14 +10,17 @@ alt: "Desktop and mobile UI mockups of the redesigned account settings page, sho
 credit: Ancestry / Know Your Pet DNA
 gallery:
   - image: "/posts/2025/pet-dna-account-settings/account-settings-mob-1.png"
-    alt: "Key pet DNA settings like display name, SMS communications opt-in, marketing opt-in with disclaimer text, and measurement system preference."
+    alt: "Mobile Pet DNA settings screen with display name, SMS updates, and marketing toggles."
     caption: "Pet DNA settings"
+    description: "Mobile view of the Pet DNA settings section under Account settings, displaying an editable Display name (Jane_Doe), an SMS updates toggle switched On alongside an editable US phone number, a Marketing opt-in toggle switched Off with legal authorization and message/data rate disclaimer text, and the Measurement system heading below."
   - image: "/posts/2025/pet-dna-account-settings/account-settings-mob-2.png"
-    alt: "Mobile view of the account profile section, surfacing connected Ancestry account details like name and email alongside pet-specific settings."
+    alt: "Mobile account profile screen with measurement system toggle and Ancestry account details."
     caption: "Surfaced Ancestry account data"
+    description: "Mobile view showing the Measurement system segmented control set to Metric over Imperial (US), followed by the Ancestry settings section. Helper copy explains that these settings are managed through the main Ancestry account alongside an Edit Ancestry settings button and read-only fields surfacing Your name, Email, and Ancestry username."
   - image: "/posts/2025/pet-dna-account-settings/account-settings-mob-3.png"
-    alt: "Mobile view of the 'Manage Pets' section, showing pet cards with avatars, roles, and quick-action buttons for data management."
+    alt: "Mobile Manage Pets screen with search, filters, and pet profile management cards."
     caption: "Centralized pet management"
+    description: "Mobile view of the Manage pets section featuring an Edit roles & permissions button, search bar, and Filters dropdown above individual pet cards. Winston (Owner) includes quick actions to Update Pet profile, Edit Roles & permissions, Download dog's data (.zip file), and Delete dog's data, while Luna (Friends & Family) displays profile, permission, and download controls."
 ---
 
 ## Overview
@@ -34,15 +37,17 @@ The primary friction point was a "Two Systems" problem: core account fields were
 
 {% imageKeys {
   "src": "/posts/2025/pet-dna-account-settings/old-settings-dsk.png",
-  "alt": "The legacy settings page featuring unclear toggles and a 'Two Systems' problem where core account fields were hidden behind a redirect button.",
+  "alt": "Legacy settings page with unclear toggles and a redirect button for core account fields.",
   "caption": "Legacy fragmented interface",
+  "description": "Illustrates the 'Two Systems' problem on the legacy settings page, featuring unclear toggles and core account fields hidden behind a redirect button.",
   "loading": "lazy"
 } %}
 
 {% imageKeys {
   "src": "/posts/2025/pet-dna-account-settings/ancestry-site-settings.png",
-  "alt": "The external Ancestry settings interface, illustrating the visual and structural gap users experienced managing inherited account details.",
+  "alt": "External Ancestry account settings interface.",
   "caption": "External Ancestry settings",
+  "description": "The external Ancestry settings interface, illustrating the visual and structural gap users experienced when managing inherited account details.",
   "loading": "lazy"
 } %}
 
@@ -58,8 +63,9 @@ I replaced undefined toggles with explicit, descriptive labels and inline helper
 
 {% imageKeys {
   "src": "/posts/2025/pet-dna-account-settings/messages-settings.png",
-  "alt": "Desktop and mobile view of redesigned messaging settings section with explicit labels for community matches and per-pet notification controls.",
+  "alt": "Desktop and mobile views of the redesigned messaging settings section.",
   "caption": "Clarified messaging logic",
+  "description": "Shows the redesigned messaging settings across desktop and mobile views, featuring explicit labels for community matches and per-pet notification controls.",
   "loading": "lazy"
 } %}
 
@@ -69,8 +75,9 @@ To prevent accidental data loss, I redesigned the deletion flow to introduce int
 
 {% imageKeys {
   "src": "/posts/2025/pet-dna-account-settings/delete-test.png",
-  "alt": "A multi-step destructive action flow for deleting pet data, using high-contrast red styling and escalating warnings about the permanence of this action.",
+  "alt": "Multi-step destructive action flow for deleting pet data.",
   "caption": "Intentional friction in destructive flows",
+  "description": "A multi-step destructive action flow for deleting pet data, using high-contrast red styling and escalating warnings about the permanence of the action.",
   "loading": "lazy"
 } %}
 
@@ -80,8 +87,9 @@ The final interface consolidates a scattered experience into a single, organized
 
 {% imageKeys {
   "src": "/posts/2025/pet-dna-account-settings/account-settings-laptop.png",
-  "alt": "A laptop mockup of the final settings interface, showing the logical grouping of pet settings and management functions in a single-page view.",
+  "alt": "Laptop mockup of the final single-page pet account settings interface.",
   "caption": "The unified settings experience",
+  "description": "Shows the final settings interface on a laptop mockup, highlighting the logical grouping of pet settings and management functions within a single-page view.",
   "loading": "lazy"
 } %}
 

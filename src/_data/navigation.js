@@ -12,10 +12,6 @@ export default {
       text: 'Projects',
       url: '/projects/'
     },
-    {
-      text: 'Recommendations',
-      url: '/recommendations/'
-    }
   ],
   bottom: [
     {

@@ -5,10 +5,10 @@ description: 'Dylan is a Senior Content Designer and UX Writer in Seattle.'
 layout: page
 gallery:
   - image: "/assets/images/about/dylan-headshot.jpg"
-    alt: "Black and white headshot of Dylan. He has curly dark hair and a groomed beard, round glasses and a dark t-shirt."
+    alt: "Black and white headshot of Dylan. He has curly dark hair, a groomed beard, and round glasses"
     caption: "Dylan"
   - image: "/assets/images/about/will.jpg"
-    alt: "A small, tan-colored chihuahua mix dog with a wide, happy expression and floppy ears. He stands in a field of bright yellow wildflowers and green grass under a clear blue sky."
+    alt: "Tan chihuahua mix with happy face and floppy ears standing in sunny field of yellow wildflowers"
     caption: "Dog"
 ---
 
